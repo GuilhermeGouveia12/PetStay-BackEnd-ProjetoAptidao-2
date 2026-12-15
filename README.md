@@ -18,7 +18,8 @@ API REST do sistema de reservas do **PetStay**, um hotel para cães e gatos.
    Usuário e URL ficam em `src/main/resources/application.properties`.
 4. **Suba a API:**
    ```bash
-   mvn spring-boot:run      # ou Run na classe PetstayApplication pela IDE
+   $env:DB_PASSWORD="sua_senha"   # PowerShell
+   mvn spring-boot:run            # ou Run na configuração PetstayApplication do IntelliJ
    ```
    A API sobe em `http://localhost:8080`.
 5. **Importe a collection** `postman/PetStay.postman_collection.json` no Postman.
