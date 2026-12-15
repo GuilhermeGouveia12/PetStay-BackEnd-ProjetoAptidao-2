@@ -13,7 +13,9 @@ API REST do sistema de reservas do **PetStay**, um hotel para cães e gatos.
    CREATE DATABASE petstay;
    ```
 2. **Rode o script das tabelas** (seção abaixo) conectado ao banco `petstay`. No DBeaver: *SQL Editor* > colar o script > **Executar script (Alt+X)**.
-3. **Ajuste usuário e senha** em `src/main/resources/application.properties`.
+3. **Defina a senha do banco** na variável de ambiente `DB_PASSWORD`
+   (IntelliJ: Run > Edit Configurations > Environment variables > `DB_PASSWORD=sua_senha`).
+   Usuário e URL ficam em `src/main/resources/application.properties`.
 4. **Suba a API:**
    ```bash
    mvn spring-boot:run      # ou Run na classe PetstayApplication pela IDE
